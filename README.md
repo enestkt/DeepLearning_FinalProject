@@ -78,7 +78,7 @@ Main steps:
 | ------------------------------ | --------------------------------------------------------- |
 | `01_ANN_Tweet.ipynb`           | ANN model for Sentiment140 tweet sentiment classification |
 | `02_CNN_Animals.ipynb`         | CNN model for Animals-10 animal image classification      |
-| `03_Autoencoder_Animals.ipynb` | Autoencoder model for animal image reconstruction         |
+| `03_Autoencoder.ipynb` | Autoencoder model for animal image reconstruction         |
 | `requirements.txt`             | Required Python libraries                                 |
 | `.gitignore`                   | Ignored files and folders                                 |
 
